@@ -226,8 +226,10 @@ The tool does not validate that the number of students in the Excel file matches
 
 **Hemant Mhalsekar**
 
-GitHub: https://github.com/hemantmhalsekar
+Live: https://co-po-pos-mapping.netlify.app/
 
-LinkedIn: https://linkedin.com/in/hemantmhalsekar
+GitHub: https://github.com/Hemant-Mhalsekar
 
-Portfolio: https://hemantmhalsekar.dev
+LinkedIn: https://www.linkedin.com/in/hemant-mhalsekar-464a50244/
+
+Portfolio: https://hemant-mhalsekar.netlify.app/
