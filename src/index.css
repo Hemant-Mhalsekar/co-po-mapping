@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Toast animations ────────────────────────────────────────────────────── */
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeOutRight {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+}
+
+.toast-enter {
+  animation: fadeInRight 0.3s ease forwards;
+}
+
+.toast-exit {
+  animation: fadeOutRight 0.3s ease forwards;
+}
+
+/* ── Print styles ─────────────────────────────────────────────────────────── */
+@media print {
+  /* Force colour/background printing in all browsers */
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Hide all interactive chrome — buttons, file inputs, the print button */
+  button,
+  input[type="file"],
+  .no-print {
+    display: none !important;
+  }
+
+  /* Strip input/select decoration so values read as plain text */
+  input:not([type="file"]),
+  select,
+  textarea {
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    -webkit-appearance: none;
+    appearance: none;
+    padding-left: 0 !important;
+  }
+
+  /* Keep toast and other fixed overlays out of print */
+  [role="alert"],
+  [aria-hidden="true"] {
+    display: none !important;
+  }
+}
