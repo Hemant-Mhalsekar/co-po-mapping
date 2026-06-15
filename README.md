@@ -4,19 +4,6 @@ A browser-based tool for computing and reporting Course Outcome (CO) and Program
 
 ---
 
-## Table of Contents
-
-1. [Project Overview](#project-overview)
-2. [Features](#features)
-3. [Tech Stack](#tech-stack)
-4. [Getting Started](#getting-started)
-5. [How To Use](#how-to-use)
-6. [Project Structure](#project-structure)
-7. [Known Limitations](#known-limitations)
-8. [Author](#author)
-
----
-
 ## Project Overview
 
 Engineering colleges accredited under the National Board of Accreditation (NBA) framework are required to measure how well students achieve defined course and program outcomes. Most faculty do this in Excel, which means formula errors, inconsistent formats, and a fresh spreadsheet every semester.
@@ -222,14 +209,27 @@ The tool does not validate that the number of students in the Excel file matches
 
 ---
 
+## Live
+
+https://co-po-pos-mapping.netlify.app/
+
+---
+
 ## Author
 
 **Hemant Mhalsekar**
-
-Live: https://co-po-pos-mapping.netlify.app/
 
 GitHub: https://github.com/Hemant-Mhalsekar
 
 LinkedIn: https://www.linkedin.com/in/hemant-mhalsekar-464a50244/
 
 Portfolio: https://hemant-mhalsekar.netlify.app/
+
+## Co-Author
+
+**Vidhya Walke**
+
+GitHub: https://github.com/vidzz22
+
+LinkedIn: https://www.linkedin.com/in/vidhyawalke/
+
